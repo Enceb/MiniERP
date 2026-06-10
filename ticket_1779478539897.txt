@@ -1,0 +1,9 @@
+========= MINI ERP =========
+Fecha: 2026-05-22T20:35:39.901033200
+
+Cliente: Carlos Gómez   
+Producto: Nike Air Force 1  
+Cantidad: 1
+Total: 120.0 €
+
+Gracias por su compra

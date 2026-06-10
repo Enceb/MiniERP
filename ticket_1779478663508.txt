@@ -1,0 +1,9 @@
+========= MINI ERP =========
+Fecha: 2026-05-22T20:37:43.509776700
+
+Cliente: Lucía Martínez
+Producto: Adidas Campus
+Cantidad: 2
+Total: 360.0 €
+
+Gracias por su compra
